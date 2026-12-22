@@ -25,7 +25,7 @@
 # check_post_update.js holds them together) and a from-zero install + render.
 
 # transformers <5.13 (5.13.0 breaks every generation - post_update.sh 2b).
-transformers>=5.0.0,<5.13.0
+transformers>=5.25.0,<5.26.0
 # What transformers <5.13 itself requires (no 0.23.0 final exists, so this is
 # 0.22.x - the version every install that renders today has).
 tokenizers>=0.22.0,<0.23.0
